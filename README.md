@@ -85,4 +85,4 @@ We were cold calling every day, and off-the-shelf CRMs were either too heavy or 
 
 ## Status
 
-Retired when Luda wound down in December 2026.
+In use until Luda wound down in December 2026.
