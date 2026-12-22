@@ -2,7 +2,7 @@
 
 A CRM built for our own sales team, made for cold calling small businesses. It has the pipeline, a power dialer in the browser, call recording, and an AI sales coach that reviews our calls.
 
-I built it in 2026 for Luda, the company I co-founded, and we used it every day.
+I built it in 2026 for Luda, the company I co-founded, and we used it every day. I taught myself to build it using Claude Code and Cursor.
 
 At Luda I made 2,000+ cold calls and booked 50+ discovery calls. LudaCRM held 5,000+ leads.
 
