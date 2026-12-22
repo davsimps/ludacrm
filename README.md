@@ -86,3 +86,5 @@ We were cold calling every day, and off-the-shelf CRMs were either too heavy or 
 ## Status
 
 In use until Luda wound down in December 2026.
+
+[davsimps.com](https://davsimps.com) · [LinkedIn](https://linkedin.com/in/davsimps)
