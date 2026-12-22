@@ -8,7 +8,7 @@ The code is private. This repo is a walkthrough of what it does and how it's bui
 
 ![The power dialer: call a lead, take notes, log the outcome, and the next lead dials automatically](media/dialer.gif)
 
-<sub>Screens show demo data. Every business, person, phone number and email is made up.</sub>
+Screens show demo data. Every business, person, phone number and email is made up.
 
 ## What it does
 
