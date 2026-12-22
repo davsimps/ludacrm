@@ -4,6 +4,8 @@ A CRM built for our own sales team, made for cold calling small businesses. It h
 
 I built it in 2026 for Luda, the company I co-founded, and we used it every day.
 
+At Luda I made 2,000+ cold calls and booked 50+ discovery calls. LudaCRM held 5,000+ leads.
+
 The code is private. This repo is a walkthrough of what it does and how it's built. Happy to demo it live.
 
 ![The power dialer: call a lead, take notes, log the outcome, and the next lead dials automatically](media/dialer.gif)
