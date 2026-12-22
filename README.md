@@ -1,8 +1,8 @@
-# Luda CRM with Power Dialer
+# LudaCRM with Power Dialer
 
 A CRM built for our own sales team, made for cold calling small businesses. It has the pipeline, a power dialer in the browser, call recording, and an AI sales coach that reviews our calls.
 
-I built it in 2026 for Luda AI, the company I co-founded, and we used it every day.
+I built it in 2026 for Luda, the company I co-founded, and we used it every day.
 
 The code is private. This repo is a walkthrough of what it does and how it's built. Happy to demo it live.
 
@@ -70,7 +70,7 @@ flowchart LR
 
 TypeScript · React · Vite · Tailwind · Supabase (Postgres, Auth, Edge Functions, pg_cron) · Twilio Voice · AssemblyAI · Claude API · Gmail API · Vercel
 
-Built with Cursor and Claude Code over March to November 2026: about 18,000 lines across 16 pages, 10 Edge Functions and 39 database migrations.
+Built with Cursor and Claude Code: about 18,000 lines across 16 pages, 10 Edge Functions and 39 database migrations.
 
 ## Why I built it
 
@@ -83,4 +83,4 @@ We were cold calling every day, and off-the-shelf CRMs were either too heavy or 
 
 ## Status
 
-Retired when Luda AI moved on from cold calling local businesses.
+Retired when Luda wound down in December 2026.
