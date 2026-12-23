@@ -1,6 +1,6 @@
 # LudaCRM with Power Dialer
 
-A CRM built for our own sales team, made for cold calling small businesses. It has the pipeline, a power dialer in the browser, call recording, and an AI sales coach that reviews our calls.
+A CRM built for our own sales team, made for cold calling small businesses. It housed all our leads, a power dialer in the browser, call recording, and an AI sales coach that reviews our calls.
 
 I built it in 2026 for Luda, the company I co-founded, and we used it every day. I taught myself to build it using Claude Code and Cursor.
 
