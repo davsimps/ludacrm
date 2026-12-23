@@ -76,12 +76,12 @@ Built with Cursor and Claude Code: about 18,000 lines across 16 pages, 10 Edge F
 
 ## Why I built it
 
-We were cold calling every day, and off-the-shelf CRMs were either too heavy or too expensive for a two-person team. Building our own let us shape it around exactly how we sold.
+We were cold calling every day, and off-the-shelf CRMs were either too heavy or too expensive for a two-person team. Building our own let us shape it around exactly what we needed out of it.
 
 ## What I learned
 
-- Reviewing your own calls is the fastest way to get better at sales. Scoring and transcripts made it a daily habit.
-- Build for the workflow you actually have. Everything in it came from a real problem we hit while calling.
+- Reviewing your own calls is the fastest way to get better at sales. The scoring and transcript features made it a daily habit.
+- Build exactly what you need and nothing more. Everything in it came from a real problem we hit while calling.
 
 ## Status
 
